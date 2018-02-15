@@ -25,9 +25,12 @@ If you are documenting a process or a build, detail the steps you took such that
 5. **Add Links** </br>
 If you found any online documents helpful, link them using the link button in the Markdown toolbar. If you referenced any other pages of this or other Wikis, include a link to the page by copying and linking the URL of the page. If you want to link to a heading on the page, click the link icon that shows up when you mouse over the heading on the respective page and copy the resulting URL.
 6. **Add Images** <br/>
-If you have taken or could take images that are useful for understanding your work, follow these steps.
-  - 1a. Clone the respective repository, place image file in images folder, commit, and push.
-  - 1b. Navigate to the [images folder](https://github.com/olinrobotics/olinrobotics.github.io/tree/master/images) of the repository and use the "Upload Files" button to upload your image file.
+If you have taken or could take images that are useful for understanding your work, follow these steps:
+  - 1a. If your picture is on your local Disk:
+    - i. Clone the respective repository, place image file in images folder, commit, and push.
+    - ii. Navigate to the [images folder](https://github.com/olinrobotics/olinrobotics.github.io/tree/master/images) of the repository and use the "Upload Files" button to upload your image file.
+  - 1b. If your picture is online:
+    - i. Copy the link to the image (not the website, the image itself)
   - 2a. Use the image icon in the toolbar, or use this syntax to put the image into your markdown file: `![minion image caption]https://github.com/olinrobotics/olinrobotics.github.io/blob/master/images/minion.png)` <br />
 ![*gasp* You found the super secret text!](https://github.com/olinrobotics/olinrobotics.github.io/blob/master/images/minion.png)
   - 2b. To resize the image, instead use this syntax and replace '200' with the desired image width.
@@ -39,4 +42,4 @@ After completing your documentation, include a line dictating when you modified 
 8. **Finishing Up** <br/>
  Commit changes and save the page. If you would like, submit a quick message stating what you documented so that if later readers have questions about a piece of documentation, they know who added it and when.
 
-*Last edited by Connor Novak on 12/01/17.* <br/>
+*Last edited by Connor Novak on 18/02/15.* <br/>
