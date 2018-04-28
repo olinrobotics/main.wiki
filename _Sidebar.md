@@ -7,7 +7,7 @@
 - [ROS]() - Robot Operating System
 - [Slack]() - Communication Platform
 ### Thrusts
-- [GRAVL]() - Ground Robotic Autonomous Vehicle Platform
+- [GRAVL](https://github.com/olinrobotics/gravl/wiki) - Ground Robotic Autonomous Vehicle Platform
 - [IRL]() - Interactive Robotics Lab
 - [ORCAS]() - Olin Robotic Collaborative Autonomous Submersibles
 - [SatyrNox]()- Fuzzy Robots
