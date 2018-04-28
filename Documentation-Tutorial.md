@@ -2,9 +2,16 @@
 This tutorial provides a general overview of documenting research work in the Olin Robotics Lab. Documentation is important both to the researcher and the organization, as it enables the collective gain of institutional knowledge and provides a way for a student's work to continue to be meaningful after they have graduated. Documentation is also useful to reference when asked about previous work. In order to create useful documentation that is easy to reference and maintain, however, several standards must be followed.
 
 ## Code Documentation
+Code Documentation consists of docstrings, in-line comments, and Readme files. Read the [Code Documentation](https://github.com/olinrobotics/main/wiki/Code-Documentation) page for details.
+
+## Hardware Documentation
+Hardware Documentation consists of design intent, list of materials, and manufacturing processes. Read the [Manufacturing Documentation](https://github.com/olinrobotics/main/wiki/Hardware-Documentation) page for details.
+
+## Electrical Documentation
+Electrical Documentation consists of power diagrams, data diagrams, power usage tables, and bills of materials. Read the [Electrical Documentation](https://github.com/olinrobotics/main/wiki/Electrical-Documentation) page for details.
 
 ## GitHub Wiki Documentation
-The majority of documentation in the lab is housed in GitHub Wikis. Each repository in the Olin Robotics Lab has a wiki attached to it that can be accessed through the link near the top of the repository's main page. The following steps detail how to create a new wiki page that is useful and easy to reference later.
+The majority of software/firmware documentation in the lab is housed in GitHub Wikis. Each repository in the Olin Robotics Lab has a wiki attached to it that can be accessed through the link near the top of the repository's main page. The following steps detail how to create a new wiki page that is useful and easy to reference later.
 
 1. **Check for Page** <br/>
 You should have done this before you started researching the concept, but ensure that no other page containing similar information exists on the wiki.
@@ -12,6 +19,7 @@ You should have done this before you started researching the concept, but ensure
 Create a new page using the green "New Page" button in the upper right of every Wiki page.
 3. **Choose Title** <br/>
 Title your page with a short (2-3 word) topic detailing the content
+4. **Copy Template** <br/>
 4. **Write Documentation** </br>
 If you are documenting a process or a build, detail the steps you took such that someone with no prior experience can follow them (See the toolbar when writing for how to properly use Markdown). If you are documenting a concept, detail the general ideas of the concept and add some notes on practical application. Write the document you wish that you had when starting the work. Check out the reference links for some useful Markdown basics. ([reference](http://rmarkdown.rstudio.com/authoring_basics.html)) ([reference](https://guides.github.com/features/mastering-markdown/))
 5. **Add Links** </br>
