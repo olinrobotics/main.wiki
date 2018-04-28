@@ -1,10 +1,10 @@
 ## Overview:
 This tutorial provides a general overview of documenting research work in the Olin Robotics Lab. Documentation is important both to the researcher and the organization, as it enables the collective gain of institutional knowledge and provides a way for a student's work to continue to be meaningful after they have graduated. Documentation is also useful to reference when asked about previous work. In order to create useful documentation that is easy to reference and maintain, however, several standards must be followed.
 
-## Code Documentation
-Code Documentation consists of docstrings, in-line comments, and Readme files. Read the [Code Documentation](https://github.com/olinrobotics/main/wiki/Code-Documentation) page for details.
+## Software Documentation
+Software Documentation consists of docstrings, in-line comments, and Readme files. Read the [Code Documentation](https://github.com/olinrobotics/main/wiki/Code-Documentation) page for details.
 
-## Hardware Documentation
+## Mechanical Documentation
 Hardware Documentation consists of design intent, list of materials, and manufacturing processes. Read the [Manufacturing Documentation](https://github.com/olinrobotics/main/wiki/Hardware-Documentation) page for details.
 
 ## Electrical Documentation
