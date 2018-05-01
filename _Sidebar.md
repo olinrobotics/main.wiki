@@ -12,5 +12,5 @@
 - [GRAVL](https://github.com/olinrobotics/gravl/wiki) - Ground Robotic Autonomous Vehicle Lab
 - [IRL](https://github.com/olinrobotics/irl) - Interactive Robotics Lab
 - [ORCAS](https://github.com/olinrobotics/orcas) - Olin Robotic Collaborative Autonomous Submersibles
-- [SatyrNox]()- Fuzzy Robots
+- [Baymax](https://github.com/olinrobotics/baymax/wiki)- Eusocial Robotics
 ### General Documentation
