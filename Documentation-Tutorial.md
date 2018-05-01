@@ -23,7 +23,7 @@ Title your page with a short (2-3 word) topic detailing the content
 The wiki has a template wiki page to help you with formatting and determining what information to place in your documentation. Go to the page, edit it, copy the markdown, and paste it into the body of your new page. ([link](https://github.com/olinrobotics/main/wiki/Thrust-Overview))
 4. **Write Documentation** </br>
 If you are documenting a process or a build, detail the steps you took such that someone with no prior experience can follow them (See the toolbar when writing for how to properly use Markdown). If you are documenting a concept, detail the general ideas of the concept and add some notes on practical application. Write the document you wish that you had when starting the work. Check out the reference links for some useful Markdown basics. ([reference](http://rmarkdown.rstudio.com/authoring_basics.html)) ([reference](https://guides.github.com/features/mastering-markdown/))
-5. **Add Lihttps://github.com/olinrobotics/main/wiki/Documentation-Tutorialnks** </br>
+5. **Add Links** </br>
 If you found any online documents helpful, link them using the link button in the Markdown toolbar. If you referenced any other pages of this or other Wikis, include a link to the page by copying and linking the URL of the page. If you want to link to a heading on the page, click the link icon that shows up when you mouse over the heading on the respective page and copy the resulting URL.
 6. **Add Images** <br/>
 If you have taken or could take images that are useful for understanding your work, follow these steps:
