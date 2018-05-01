@@ -10,7 +10,7 @@
 ### Thrusts
 - [Overview](https://github.com/olinrobotics/main/wiki/Thrust-Overview) - Overview of Thrust Work
 - [GRAVL](https://github.com/olinrobotics/gravl/wiki) - Ground Robotic Autonomous Vehicle Lab
-- [IRL]() - Interactive Robotics Lab
-- [ORCAS]() - Olin Robotic Collaborative Autonomous Submersibles
+- [IRL](https://github.com/olinrobotics/irl) - Interactive Robotics Lab
+- [ORCAS](https://github.com/olinrobotics/orcas) - Olin Robotic Collaborative Autonomous Submersibles
 - [SatyrNox]()- Fuzzy Robots
 ### General Documentation
