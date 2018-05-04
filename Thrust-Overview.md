@@ -19,3 +19,11 @@ The Olin Robotics Lab is broken up into separate thrusts working on different as
 | C++       |          | Intel NUC               | 72MHz Radio               | Rosserial on Arduino Teensy     |
 |           |          |                         | Logitech Controller       | Game Controller ROS interface   |
 |           |          |                         |                           | Road Detection                  |
+
+## Baymax: Eusocial Robotics
+| Languages | Packages | Computational Platforms | Electronics               | Projects                              |
+|-----------|----------|-------------------------|---------------------------|---------------------------------------|
+| Python    | OpenCV   | Arduino Mega            | Arduino Motorshield       | Peekaboo with Face Detection          |
+| C++       | nltk     |                         | Hi-Tech Servos            | Gesture Mimicking Using Kinect        |
+|           |          |                         |                           | Emotional Model for Robots Using nltk |
+|           |          |                         |                           | Fluid Reinforced Soft Robotics        |
