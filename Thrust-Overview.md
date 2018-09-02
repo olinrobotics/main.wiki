@@ -43,7 +43,7 @@ A high priority this semester was the development of a structured light laser im
 #### Variable Ballast UUV
 We spent a good amount of time this semester developing the supportive mechanical systems for an intermediate testing rig called the Skipjack. Originally a 40 inch model submarine, this vehicle will serve as the first testing platform for the Olin Cross Tunnel Thruster system. Because the submarine was originally a model, there was no pre-existing CAD to describe its geometry. As such, a lot of effort was put into accurately modeling the complex 3D geometry of the submarine’s hull. The CAD model was essential for further designing other mechanical components of the sub, such as the dedicated laser/camera pressure hull at the fore of the vehicle, as well as the placements/mounting points for the cross tunnel thrusters. This work in modeling the future testing platform for this project will expedite the development process in the coming semester as the structured light navigation gets integrated directly into the main vehicle. In addition to using the CAD as a tool for designing mounts that can interface with the sub’s fiberglass hull, we will be able to use the CAD model to determine important and complex features of the submarine, such as the center of buoyancy and center of mass, as to make more informed and nuanced engineering decisions.
 
-## MORA: Miniature Oscillatory Robotic Agent (Robofish swarms!)
+## MORA: Miniature Oscillatory Robot Agent (Robofish swarms!)
 | Languages | Packages | Computational Platforms | Electronics   | Projects                      |
 |-----------|----------|-------------------------|---------------|-------------------------------|
 | C++       |          | Arduino                 | L298 H-Bridge | Untethering MORA              |
@@ -58,3 +58,5 @@ MORA can currently swim forwards at a slow speed. How do we increase the speed a
 
 #### MIC Actuator Feedback Control
 Our MIC actuator can move back and forth, and controlling the PWM signal and turning off the current for some time can force the MIC to move in a sinusoidal motion. However, we only know if the actuator is either right or left. Can we get positional feedback for our actuators to create a more accurate control loop? We will be playing around with Hall effect sensors to measure the direction of electric fields. Additionally, there is potential to find other tiny, inexpensive actuators, like RC plane motors which use the same MIC principle, but are already configured for proportional control.
+
+_Last edited by ksoltan: 9/2/2018_
