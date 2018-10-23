@@ -3,7 +3,7 @@
 - [Arduino]() - Embedded Microcontroller Platform
 - [Asana]() - Task Management Software
 - [Documentation](https://github.com/olinrobotics/main/wiki/Documentation-Tutorial) - Github Wiki Use
-- [GitHub]() - Version Control Software
+- [GitHub](https://github.com/olinrobotics/olinrobotics.github.io/wiki/Tutorial:-Basics-of-Github) - Version Control Software
 - [Raspberry Pi]() - Single-Board Computer Platform
 - [ROS]() - Robot Operating System
 - [Slack]() - Communication Platform
