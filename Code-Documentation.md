@@ -21,6 +21,7 @@ A common hubris seen in beginner programmers is the tendency to write large chun
 3. **Follow a Format** <br/>
 Before you were born, people who were already stellar at programming created coding styles that are conducive to understanding. Even if you think you know better, swallow your pride and look up some general styles. These tips help you name variables, constants, functions, etc. They tell you what and where to comment and how to manage curly braces.
 - C++ Style convention: Link 1
+- C++ `.h` vs `.cpp` file documentation: Link 2
 
 4. **Comment Your Code** <br/>
 Many programmers believe that good code speaks for itself. However, code that speaks for itself is rarely helpful to the beginner or novice programmer looking to expand their toolbox. In order to make your code maintainable in the Robolab, you need to comment liberally. There should be a comment at least every few lines of code, and multi-line comments for separate functions or chunks of code that perform a specific task. These comments allow your code to be used not only in it's intended purpose, but also as an example for the students who come after you.
@@ -37,3 +38,4 @@ using Ctrl-C.
 
 ### Links
 1. C++ General writing conventions ([link](http://www.edparrish.net/common/cppdoc.html#ovw))
+2. C++ Function Documentation Header vs. Source ([link](https://softwareengineering.stackexchange.com/questions/84071/is-it-better-to-document-functions-in-the-header-file-or-the-source-file))
