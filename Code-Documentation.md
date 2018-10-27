@@ -39,3 +39,4 @@ using Ctrl-C.
 ### Links
 1. C++ General writing conventions ([link](http://www.edparrish.net/common/cppdoc.html#ovw))
 2. C++ Function Documentation Header vs. Source ([link](https://softwareengineering.stackexchange.com/questions/84071/is-it-better-to-document-functions-in-the-header-file-or-the-source-file))
+3. C++ Header and Source Handling ([link](http://www.math.uaa.alaska.edu/~afkjm/csce211/handouts/SeparateCompilation.pdf))
