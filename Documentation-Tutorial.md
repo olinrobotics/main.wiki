@@ -48,8 +48,11 @@ If you have taken or could take images that are useful for understanding your wo
 `<img src="https://github.com/olinrobotics/olinrobotics.github.io/blob/master/images/minion.png" width="200">`
 <img src="https://github.com/olinrobotics/olinrobotics.github.io/blob/master/images/minion.png" width="200">
 
-8. **Save Page** <br/>
+8. **Add Tables** <br/>
+Go to the Markdown Tables generator ([link](https://www.tablesgenerator.com/markdown_tables#)), input your table information, and paste the resulting information into your markdown file. If you deal with multiple tables, it might be a good idea to copy the tables into a spreadsheet and save it to the repository.
+
+9. **Save Page** <br/>
  Commit changes and save the page. If you would like, submit a quick message stating what you documented so that if later readers have questions about a piece of documentation, they know who added it and when.
 
-9. **Linking** <br/>
+10. **Linking** <br/>
 You're almost done! The last step is to make sure future research students can find your work. Copy the link to your page and paste it into any location you feel is important for people to be able to find it. If it's a fairly high level concept, it might belong in the sidebar Table of Contents. It also might link from a platform-specific page. If you are unsure, ask your thrust leader.
