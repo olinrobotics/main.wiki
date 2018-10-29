@@ -6,7 +6,8 @@
 - [GitHub](https://github.com/olinrobotics/olinrobotics.github.io/wiki/Tutorial:-Basics-of-Github) - Version Control Software
 - [Raspberry Pi]() - Single-Board Computer Platform
 - [ROS]() - Robot Operating System
-- [Slack]() - Communication Platform
+- [Slack](https://olinrobo.slack.com/) - Communication Platform
+- [Ubuntu](https://github.com/olinrobotics/main/wiki/Ubuntu-Dual-Boot-Tutorial) - Operating System
 ### Thrusts
 - [Overview](https://github.com/olinrobotics/main/wiki/Thrust-Overview) - Overview of Thrust Work
 - [GRAVL](https://github.com/olinrobotics/gravl/wiki) - Ground Robotic Autonomous Vehicle Lab
