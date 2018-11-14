@@ -8,6 +8,7 @@
 - [ROS]() - Robot Operating System
 - [Slack](https://olinrobo.slack.com/) - Communication Platform
 - [Ubuntu](https://github.com/olinrobotics/main/wiki/Ubuntu-Dual-Boot-Tutorial) - Operating System
+- [XBee](https://github.com/olinrobotics/main/wiki/XBee-Radios) - Microcontroller-compatible radio system
 ### Thrusts
 - [Overview](https://github.com/olinrobotics/main/wiki/Thrust-Overview) - Overview of Thrust Work
 - [GRAVL](https://github.com/olinrobotics/gravl/wiki) - Ground Robotic Autonomous Vehicle Lab
