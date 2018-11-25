@@ -24,7 +24,7 @@ XBees can be used in various configurations with Arduinos. A typical setup is on
 1. Follow Sparkfun's XBee Shield Hookup Guide ([link](https://learn.sparkfun.com/tutorials/xbee-shield-hookup-guide)). This guide provides a walkthrough of the shield and some example code.
   * If constantly recieving data through serial monitor, see Troubleshooting
 
-## Programming Computer-Side XBee
+## Using XBee with Python
 1. To communicate using XBees within Python, use the xbee library
   * Documentation at [pypi.python.org](https://pypi.python.org/pypi/XBee) & [python-xbee.readthedocs.io](https://python-xbee.readthedocs.io/en/latest/)
   * Useful tutorial at [Steven Erdmanczyk Jr's website](http://serdmanczyk.github.io/XBeeAPI-PythonArduino-Tutorial/)
