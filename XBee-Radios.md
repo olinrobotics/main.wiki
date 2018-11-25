@@ -28,6 +28,10 @@ XBees can be used in various configurations with Arduinos. A typical setup is on
 1. To communicate using XBees within Python, use the xbee library
   * Documentation at [pypi.python.org](https://pypi.python.org/pypi/XBee) & [python-xbee.readthedocs.io](https://python-xbee.readthedocs.io/en/latest/)
   * Useful tutorial at [Steven Erdmanczyk Jr's website](http://serdmanczyk.github.io/XBeeAPI-PythonArduino-Tutorial/)
+## Using XBee with C++
+To communicate using XBees from within a C++ program, you need to be able to read and write from serial ports. One library that enables this functionality is LibSerial.
+1. Go to crayzeewulf's GitHub Repository for libserial and follow the instructions in the `README.md` ([link](https://github.com/crayzeewulf/libserial)) to install libserial.
+2. Work through the tutorials in the LibSerial documentation ([link](https://media.readthedocs.org/pdf/libserial/latest/libserial.pdf)), or work with the example code in the `examples` directory of the libserial repository ([link](https://github.com/crayzeewulf/libserial/tree/master/examples)).
 
 
 ##### Notes:
@@ -44,6 +48,7 @@ XBees can be used in various configurations with Arduinos. A typical setup is on
 [5]: Mouser XBee Pro S3B ([link](http://www.mouser.com/ProductDetail/Digi-International/XBP9B-XCWT-002/?qs=bzXpJip73spEyMhmjuoP5w%3D%3D&gclid=CjwKEAjwh9PGBRCfso2n3ODgvUcSJAAhpW5oVDqlDysG84re2l3V9UD49cnvlc904QLzBLGSuZqFGhoC5j7w_wcB))  
 [6]: Sparkfun XBee Explorer USB ([link](https://www.sparkfun.com/products/11812))
 [7]: XCTU Software Installation ([link](https://www.digi.com/resources/documentation/digidocs/90001526/tasks/t_download_and_install_xctu_linux.htm?tocpath=Set%20up%20%20your%20XBee%20devices%7CDownload%20and%20install%20XCTU%7C_____2))
+[8]: Digi Forum PC-XBee c++ Communication Thread ([link](https://www.digi.com/support/forum/39421/pc-xbee-c-communication))
 
 ## Troubleshooting:
 * [Common XBee Mistakes](https://www.faludi.com/projects/common-xbee-mistakes/) - A list of possible bugs by some guy named Faludi
