@@ -6,32 +6,30 @@ _"According to Digi “XBee modules are embedded solutions providing wireless en
 
 XBees can be used in various configurations with Arduinos. A typical setup is one XBee[5] connected with an XBee shield[4] to an Arduino Uno for the rover side, and an XBee USB Explorer connected to another XBee.
 
-# Software:
-
-### Arduino Side:
-* Followed these instructions: [XBee Shield Hookup Guide](https://learn.sparkfun.com/tutorials/xbee-shield-hookup-guide)
-* If constantly recieving data through serial monitor, see Troubleshooting
-* If using Arduino Uno, unplug, remove XBee Shield, download code, then unplug and re-install XBee Shield before running code.
+## Basic Setup:
 
 ### Computer Side:
 1. Install XCTU Software for Linux ([link](https://www.digi.com/resources/documentation/digidocs/90001526/tasks/t_download_and_install_xctu_linux.htm?tocpath=Set%20up%20%20your%20XBee%20devices%7CDownload%20and%20install%20XCTU%7C_____2))
+
 2. Mark file as executable with command `chmod u+x 40002881_T.run`
+
 3. Run executable with command `./40002881_T.run` (Note: This WILL throw an error! Continue to the next step anyway.)
+
 4. Open application through Desktop with command `sudo ./XCTU.desktop`
 * Note: If this does not work for you, cd to `/opt/Digi` and try running the open application command there
-5. Follow these instructions: [Exploring XBees and XCTU](https://learn.sparkfun.com/tutorials/exploring-xbees-and-xctu/starting-with-x-ctu)
-* Radios on Not-the-Remus set to configuration:
-  * Radio 1:
-    * PAN ID: E4
-    * DT (Destination Address): 1
-    * MY (Source Address): 0
-  * Radio 2:
-    * PAN ID: E4
-    * DT (Destination Address): 0
-    * MY (Source Address): 1
-* To communicate using XBees within Python, use the xbee library
+
+5. When first starting out with XBees, ensure their settings are defaulted through XCTU, get them communicating with example code, then customize the network to minimize chance of crosstalk with other radio pairs. Follow these instructions to set up the XBee network: [Exploring XBees and XCTU](https://learn.sparkfun.com/tutorials/exploring-xbees-and-xctu/starting-with-x-ctu)
+
+### Arduino Side:
+1. Follow Sparkfun's XBee Shield Hookup Guide ([link](https://learn.sparkfun.com/tutorials/xbee-shield-hookup-guide)). This guide provides a walkthrough of the shield and some example code.
+  * If constantly recieving data through serial monitor, see Troubleshooting
+
+## Programming Computer-Side XBee
+1. To communicate using XBees within Python, use the xbee library
   * Documentation at [pypi.python.org](https://pypi.python.org/pypi/XBee) & [python-xbee.readthedocs.io](https://python-xbee.readthedocs.io/en/latest/)
   * Useful tutorial at [Steven Erdmanczyk Jr's website](http://serdmanczyk.github.io/XBeeAPI-PythonArduino-Tutorial/)
+
+
 ##### Notes:
 * When discovering XBee radio, if XCTU says to reset the radio, short pins 10 and 5 on the Adapter board ([source](https://www.digi.com/support/forum/39380/where-is-a-switch-reset-on-xbee-module))
 * When submerged in a pelican case, the XBee radio communication depth is approximately 2 feet, based on rudimentary testing
@@ -47,11 +45,8 @@ XBees can be used in various configurations with Arduinos. A typical setup is on
 [6]: Sparkfun XBee Explorer USB ([link](https://www.sparkfun.com/products/11812))
 [7]: XCTU Software Installation ([link](https://www.digi.com/resources/documentation/digidocs/90001526/tasks/t_download_and_install_xctu_linux.htm?tocpath=Set%20up%20%20your%20XBee%20devices%7CDownload%20and%20install%20XCTU%7C_____2))
 
-### Troubleshooting:
+## Troubleshooting:
 * [Common XBee Mistakes](https://www.faludi.com/projects/common-xbee-mistakes/) - A list of possible bugs by some guy named Faludi
 * [Topic: XBee Pro Constantly Streaming Data](http://forum.arduino.cc/index.php?topic=239485.15) - A forum topic about an issue with XBee Pros
 * [Topic - XBee Pro XSC 53B Unable to Enter API Mode](https://www.digi.com/support/forum/6667/xbee-pro-xsc-s3b-unable-to-enter-api-mode) - An unanswered forum topic about an issue with integrating XBees and Python
   * Per [this forum thread](https://www.digi.com/support/forum/40172/xbee-pro-xsc-s3-900-mhz-api-drivers), XBee PRO S3Bs do not support API mode.
-
-### Vocabulary:
-* [UART](https://learn.sparkfun.com/tutorials/serial-communication/uarts): Universal Asynchronous Reciever/Transmitter
