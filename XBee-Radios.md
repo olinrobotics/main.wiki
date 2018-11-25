@@ -1,3 +1,5 @@
+<img src="https://cdn-shop.adafruit.com/1200x900/964-00.jpg" width=600>
+
 # Overview
 
 Here's a quick explanation of XBee radios, taken from SparkFun's Xbee Buying Guide[1]:  
@@ -9,6 +11,9 @@ XBees can be used in various configurations with Arduinos. A typical setup is on
 ## Basic Setup:
 
 ### Computer Side:
+
+<img src="https://cdn.sparkfun.com/assets/learn_tutorials/3/5/3/explorer-roundup_new.jpg" height=200>
+
 1. Install XCTU Software for Linux ([link](https://www.digi.com/resources/documentation/digidocs/90001526/tasks/t_download_and_install_xctu_linux.htm?tocpath=Set%20up%20%20your%20XBee%20devices%7CDownload%20and%20install%20XCTU%7C_____2))
 
 2. Mark file as executable with command `chmod u+x 40002881_T.run`
@@ -21,6 +26,9 @@ XBees can be used in various configurations with Arduinos. A typical setup is on
 5. When first starting out with XBees, ensure their settings are defaulted through XCTU, get them communicating with example code, then customize the network to minimize chance of crosstalk with other radio pairs. Follow these instructions to set up the XBee network: [Exploring XBees and XCTU](https://learn.sparkfun.com/tutorials/exploring-xbees-and-xctu/starting-with-x-ctu)
 
 ### Arduino Side:
+
+<img src="https://cdn.sparkfun.com/assets/learn_tutorials/2/3/0/shield-assembled.png" width=300>
+
 1. Follow Sparkfun's XBee Shield Hookup Guide ([link](https://learn.sparkfun.com/tutorials/xbee-shield-hookup-guide)). This guide provides a walkthrough of the shield and some example code.
   * If constantly recieving data through serial monitor, see Troubleshooting
 
