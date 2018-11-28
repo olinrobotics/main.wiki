@@ -2,7 +2,7 @@
 
 # Overview
 
-Here's a quick explanation of XBee radios, taken from SparkFun's Xbee Buying Guide[1]:  
+Here's a quick explanation of XBee radios, taken from SparkFun's Xbee Buying Guide ([link](https://www.sparkfun.com/pages/xbee_guide)):  
 
 _"According to Digi “XBee modules are embedded solutions providing wireless end-point connectivity to devices. These modules use the IEEE 802.15.4 networking protocol for fast point-to-multipoint or peer-to-peer networking. They are designed for high-throughput applications requiring low latency and predictable communication timing.“ So basically XBee is Digi’s own Zigbee based protocol. In layman’s term they are wicked cool, and fairly easy to use wireless modules."_
 
@@ -23,7 +23,10 @@ XBees can be used in various configurations with Arduinos. A typical setup is on
 4. Open application through Desktop with command `sudo ./XCTU.desktop`
 * Note: If this does not work for you, cd to `/opt/Digi` and try running the open application command there
 
-5. When first starting out with XBees, ensure their settings are defaulted through XCTU, get them communicating with example code, then customize the network to minimize chance of crosstalk with other radio pairs. Follow these instructions to set up the XBee network: [Exploring XBees and XCTU](https://learn.sparkfun.com/tutorials/exploring-xbees-and-xctu/starting-with-x-ctu)
+5. When first starting out with XBees, ensure their settings are defaulted through XCTU, get them communicating with example code, then customize the network to minimize chance of crosstalk with other radio pairs. Follow Sparkfun's Exploring XBees and XCTU Tutorial to set up the XBee network ([link](https://learn.sparkfun.com/tutorials/exploring-xbees-and-xctu/starting-with-x-ctu)).
+
+* When discovering XBee radio, if XCTU says to reset the radio, short pins 10 and 5 on the Adapter board ([source](https://www.digi.com/support/forum/39380/where-is-a-switch-reset-on-xbee-module)).
+* XCTU Documentation ([link](https://www.digi.com/resources/documentation/digidocs/90001458-13/default.htm#concept/c_90001458-13_start.htm%3FTocPath%3D_____1))
 
 ### Arduino Side:
 #### Sparkfun XBee Shield
@@ -54,13 +57,6 @@ To communicate using XBees from within a C++ program, you need to be able to rea
 1. Go to crayzeewulf's GitHub Repository for libserial and follow the instructions in the `README.md` ([link](https://github.com/crayzeewulf/libserial)) to install libserial.
 2. Work through the tutorials in the LibSerial documentation ([link](https://media.readthedocs.org/pdf/libserial/latest/libserial.pdf)), or work with the example code in the `examples` directory of the libserial repository ([link](https://github.com/crayzeewulf/libserial/tree/master/examples)).
 
-
-##### Notes:
-* When discovering XBee radio, if XCTU says to reset the radio, short pins 10 and 5 on the Adapter board ([source](https://www.digi.com/support/forum/39380/where-is-a-switch-reset-on-xbee-module))
-* When submerged in a pelican case, the XBee radio communication depth is approximately 2 feet, based on rudimentary testing
-
-[Documentation](https://www.digi.com/resources/documentation/digidocs/90001458-13/default.htm#concept/c_90001458-13_start.htm%3FTocPath%3D_____1) on XCTU
-
 ## Links:
 [1]: Sparkfun XBee Buying Guide ([link](https://www.sparkfun.com/pages/xbee_guide))  
 [2]: Rob Faludi Programming Arduino Wirelessly ([link](https://www.faludi.com/itp_coursework/meshnetworking/XBee/XBee_program_Arduino_wireless.html))  
@@ -76,3 +72,4 @@ To communicate using XBees from within a C++ program, you need to be able to rea
 * [Topic: XBee Pro Constantly Streaming Data](http://forum.arduino.cc/index.php?topic=239485.15) - A forum topic about an issue with XBee Pros
 * [Topic - XBee Pro XSC 53B Unable to Enter API Mode](https://www.digi.com/support/forum/6667/xbee-pro-xsc-s3b-unable-to-enter-api-mode) - An unanswered forum topic about an issue with integrating XBees and Python
   * Per [this forum thread](https://www.digi.com/support/forum/40172/xbee-pro-xsc-s3-900-mhz-api-drivers), XBee PRO S3Bs do not support API mode.
+* XCTU Documentation ([link](https://www.digi.com/resources/documentation/digidocs/90001458-13/default.htm#concept/c_90001458-13_start.htm%3FTocPath%3D_____1))
