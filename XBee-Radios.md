@@ -26,11 +26,24 @@ XBees can be used in various configurations with Arduinos. A typical setup is on
 5. When first starting out with XBees, ensure their settings are defaulted through XCTU, get them communicating with example code, then customize the network to minimize chance of crosstalk with other radio pairs. Follow these instructions to set up the XBee network: [Exploring XBees and XCTU](https://learn.sparkfun.com/tutorials/exploring-xbees-and-xctu/starting-with-x-ctu)
 
 ### Arduino Side:
-
+#### Sparkfun XBee Shield
 <img src="https://cdn.sparkfun.com/assets/learn_tutorials/2/3/0/shield-assembled.png" width=300>
 
-1. Follow Sparkfun's XBee Shield Hookup Guide ([link](https://learn.sparkfun.com/tutorials/xbee-shield-hookup-guide)). This guide provides a walkthrough of the shield and some example code.
-  * If constantly recieving data through serial monitor, see Troubleshooting
+1. Follow Sparkfun's XBee Shield Hookup Guide ([link](https://learn.sparkfun.com/tutorials/xbee-shield-hookup-guide)). This guide provides a walkthrough of the shield and some example code. If you are constantly receiving data through serial monitor, see the Troubleshooting section below.
+
+2. More example code is available at olinrobotics/learning-resources under `/xbee` ([link](https://github.com/olinrobotics/learning-resources)).
+
+#### Sparkfun Wireless Motor Driver Shield
+
+<img src="https://cdn.sparkfun.com/r/500-500/assets/parts/1/2/2/4/3/14285-01.jpg" width=300>
+
+1. Follow Sparkfun's Wireless Motor Driver Shield Hookup Guide ([link](https://learn.sparkfun.com/tutorials/wireless-motor-driver-shield-hookup-guide/all)).
+
+2. More example code is available at olinrobotics/learning-resources under `/xbee` ([link](https://github.com/olinrobotics/learning-resources)).
+
+## Using XBee with Terminal
+
+For Linux Users, If you want to use the terminal to communicate with the robot rather than XCTU or the Serial monitor through a cable, follow Sparkfun's Serial Terminal Basics Tutorial ([link](https://learn.sparkfun.com/tutorials/terminal-basics/command-line-windows-mac-linux))
 
 ## Using XBee with Python
 1. To communicate using XBees within Python, use the xbee library
