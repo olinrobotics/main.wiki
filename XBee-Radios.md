@@ -2,7 +2,7 @@
 
 # Overview
 
-Here's a quick explanation of XBee radios, taken from SparkFun's Xbee Buying Guide ([link](https://www.sparkfun.com/pages/xbee_guide)):  
+XBee radios are a (relatively) easy way to communicate with your Arduino wirelessly in the same manner that you would through the Serial Monitor. Here's a quick explanation of XBee radios, taken from SparkFun's Xbee Buying Guide ([link](https://www.sparkfun.com/pages/xbee_guide)):  
 
 _"According to Digi “XBee modules are embedded solutions providing wireless end-point connectivity to devices. These modules use the IEEE 802.15.4 networking protocol for fast point-to-multipoint or peer-to-peer networking. They are designed for high-throughput applications requiring low latency and predictable communication timing.“ So basically XBee is Digi’s own Zigbee based protocol. In layman’s term they are wicked cool, and fairly easy to use wireless modules."_
 
@@ -10,20 +10,26 @@ XBees can be used in various configurations with Arduinos. A typical setup is on
 
 ## Basic Setup:
 
+Goal: Send commands from your computer through an XBee connected to an explorer board. The Computer-side XBee will send commands to an XBee attached to the shield on your Arduino and allow you to toggle the onboard LED. To do that, first set up the computer side of the link, then the Arduino side of the link.
+
 ### Computer Side:
 
 <img src="https://cdn.sparkfun.com/assets/learn_tutorials/3/5/3/explorer-roundup_new.jpg" height=200>
 
-1. Install XCTU Software for Linux ([link](https://www.digi.com/resources/documentation/digidocs/90001526/tasks/t_download_and_install_xctu_linux.htm?tocpath=Set%20up%20%20your%20XBee%20devices%7CDownload%20and%20install%20XCTU%7C_____2))
+XCTU software has multiple functions. It's primary function is to allow you to change settings on your XBee radios and update their firmware. These steps are how you ensure that your radios talk to each other and not other radios. The software also acts as a Serial Monitor that tells you what is happening on the 
 
-2. Mark file as executable with command `chmod u+x 40002881_T.run`
+1. Download XCTU Software for Linux from Digi's Install XCTU - Linux page ([link](https://www.digi.com/resources/documentation/digidocs/90001526/tasks/t_download_and_install_xctu_linux.htm?tocpath=Set%20up%20%20your%20XBee%20devices%7CDownload%20and%20install%20XCTU%7C_____2)). These instructions will place the `40002881_T.run` file in your Downloads folder.
 
-3. Run executable with command `./40002881_T.run` (Note: This WILL throw an error! Continue to the next step anyway.)
+2. Navigate to your Downloads folder via Terminal `cd ~/Downloads and mark the file as executable with command `chmod u+x 40002881_T.run`.
 
-4. Open application through Desktop with command `sudo ./XCTU.desktop`
+3. Run executable with command `./40002881_T.run` (Note: This might throw an error, continue on to the next step anyway). Running this file will start the XCTU installation.
+
+4. Upon reaching the window that asks you for the install location, choose a location. If you use any location above the main folder, you will need to use `sudo` to open the program. 
+
+5. Open application through Desktop with command `sudo ./XCTU.desktop` while in your install location
 * Note: If this does not work for you, cd to `/opt/Digi` and try running the open application command there
 
-5. When first starting out with XBees, ensure their settings are defaulted through XCTU, get them communicating with example code, then customize the network to minimize chance of crosstalk with other radio pairs. Follow Sparkfun's Exploring XBees and XCTU Tutorial to set up the XBee network ([link](https://learn.sparkfun.com/tutorials/exploring-xbees-and-xctu/starting-with-x-ctu)).
+6. Follow Sparkfun's Exploring XBees and XCTU Tutorial to set up the XBee network ([link](https://learn.sparkfun.com/tutorials/exploring-xbees-and-xctu/starting-with-x-ctu)).
 
 * When discovering XBee radio, if XCTU says to reset the radio, short pins 10 and 5 on the Adapter board ([source](https://www.digi.com/support/forum/39380/where-is-a-switch-reset-on-xbee-module)).
 * XCTU Documentation ([link](https://www.digi.com/resources/documentation/digidocs/90001458-13/default.htm#concept/c_90001458-13_start.htm%3FTocPath%3D_____1))
