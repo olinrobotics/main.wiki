@@ -38,17 +38,26 @@ XCTU software has multiple functions. It's primary function is to allow you to c
 #### Sparkfun XBee Shield
 <img src="https://cdn.sparkfun.com/assets/learn_tutorials/2/3/0/shield-assembled.png" width=300>
 
+##### Arduino Uno
 1. Follow Sparkfun's XBee Shield Hookup Guide ([link](https://learn.sparkfun.com/tutorials/xbee-shield-hookup-guide)). This guide provides a walkthrough of the shield and some example code. If you are constantly receiving data through serial monitor, see the Troubleshooting section below.
 
 2. More example code is available at olinrobotics/learning-resources under `/xbee` ([link](https://github.com/olinrobotics/learning-resources)).
+
+##### Arduino Mega
+
+Due to the Mega's configuration of hardware and software serial-available ports, SoftwareSerial on the 2 and 3 pins doesn't work. To use this shield, you need to use different SoftwareSerial pins, and modify the shield electrically. Follow the instructions in the "Software Serial Note" in the step 1 tutorial for Unos (above), and modify the port numbers in the example code to match.
 
 #### Sparkfun Wireless Motor Driver Shield
 
 <img src="https://cdn.sparkfun.com/r/500-500/assets/parts/1/2/2/4/3/14285-01.jpg" width=300>
 
+##### Arduino Uno
 1. Follow Sparkfun's Wireless Motor Driver Shield Hookup Guide ([link](https://learn.sparkfun.com/tutorials/wireless-motor-driver-shield-hookup-guide/all)).
 
 2. More example code is available at olinrobotics/learning-resources under `/xbee` ([link](https://github.com/olinrobotics/learning-resources)).
+
+##### Arduino Mega
+Due to the Mega's configuration of hardware and software serial-available ports, SoftwareSerial on the A0 and A1 pins doesn't work fully. You can receive data, but not send it from the computer side. To use this shield, you need to use HardwareSerial. Follow the above instructions for Arduino Unos, but use the HardwareSerial example code and switch settings.
 
 ## Using XBee with Terminal
 
@@ -72,6 +81,7 @@ To communicate using XBees from within a C++ program, you need to be able to rea
 [6]: Sparkfun XBee Explorer USB ([link](https://www.sparkfun.com/products/11812))
 [7]: XCTU Software Installation ([link](https://www.digi.com/resources/documentation/digidocs/90001526/tasks/t_download_and_install_xctu_linux.htm?tocpath=Set%20up%20%20your%20XBee%20devices%7CDownload%20and%20install%20XCTU%7C_____2))
 [8]: Digi Forum PC-XBee c++ Communication Thread ([link](https://www.digi.com/support/forum/39421/pc-xbee-c-communication))
+[9]: Arduino Forum XBee Arduino Thread ([link](http://forum.arduino.cc/index.php?topic=383874.0))
 
 ## Troubleshooting:
 * [Common XBee Mistakes](https://www.faludi.com/projects/common-xbee-mistakes/) - A list of possible bugs by some guy named Faludi
