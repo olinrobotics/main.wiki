@@ -12,7 +12,7 @@
 ### Thrusts
 - [Overview](https://github.com/olinrobotics/main/wiki/Thrust-Overview) - Overview of Thrust Work
 - [GRAVL](https://github.com/olinrobotics/gravl/wiki) - Ground Robotic Autonomous Vehicle Lab
-- [IRL](https://github.com/olinrobotics/irl) - Interactive Robotics Lab
+- [HIRo](https://github.com/olinrobotics/hiro) - Human Interactions Robotics Laboratory
 - [ORCAS](https://github.com/olinrobotics/orcas) - Olin Robotic Collaborative Autonomous Submersibles
 - [Baymax](https://github.com/olinrobotics/baymax/wiki)- Eusocial Robotics
 - [MORA](https://github.com/ksoltan/RoboFish/wiki) - Miniature Oscillating Robot Agent (robofish swarms!)
