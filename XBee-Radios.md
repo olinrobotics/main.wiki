@@ -24,9 +24,13 @@ XCTU software has multiple functions. It's primary function is to allow you to c
 
 3. Run executable with command `./40002881_T.run` (Note: This might throw an error, continue on to the next step anyway). Running this file will start the XCTU installation.
 
-4. Upon reaching the window that asks you for the install location, choose a location. If you use any location above the main folder, you will need to use `sudo` to open the program. 
+4. Upon reaching the window that asks you for the install location, choose a location.
+  * If this location has special permissions (ex. installing in `/opt`), you will need to do a bit more configuring (see next step).
 
-5. Open application through Desktop with command `sudo ./XCTU.desktop` while in your install location
+5. Finish the installation (You can delete the .run file now if you wish). If you installed into a special permissions folder, follow these directions:
+
+
+6. Open application through Desktop with command `sudo ./XCTU.desktop` while in your install location
 * Note: If this does not work for you, cd to `/opt/Digi` and try running the open application command there
 
 6. Follow Sparkfun's Exploring XBees and XCTU Tutorial to set up the XBee network ([link](https://learn.sparkfun.com/tutorials/exploring-xbees-and-xctu/starting-with-x-ctu)).
