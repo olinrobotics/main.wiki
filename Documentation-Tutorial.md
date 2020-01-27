@@ -4,7 +4,7 @@
   a. [Software](https://github.com/olinrobotics/main/wiki/Code-Documentation) <br/>
   b. [Mechanical](https://github.com/olinrobotics/main/wiki/Hardware-Documentation) <br/>
   c. [Electrical](https://github.com/olinrobotics/main/wiki/Electrical-Documentation) <br/>
-  d. [GitHub Wiki](#github-wiki) <br/>
+  d. [GitHub Wiki](#github-wiki-documentation) <br/>
 
 # Overview:
 This tutorial provides a general overview of documenting research work in the Olin Robotics Lab. Documentation is important both to the researcher and the organization, as it enables the collective gain of institutional knowledge and provides a way for a student's work to continue to be meaningful after they have graduated. Documentation is also useful to reference when asked about previous work. In order to create useful documentation that is easy to reference and maintain, however, several standards must be followed.  
@@ -56,3 +56,10 @@ Go to the Markdown Tables generator ([link](https://www.tablesgenerator.com/mark
 
 10. **Linking** <br/>
 You're almost done! The last step is to make sure future research students can find your work. Copy the link to your page and paste it into any location you feel is important for people to be able to find it. If it's a fairly high level concept, it might belong in the sidebar Table of Contents. It also might link from a platform-specific page. If you are unsure, ask your thrust leader.
+
+### Sources
+- [Markdown Basics](https://rmarkdown.rstudio.com/authoring_basics.html) - Quick reference sheet for basic Markdown skills
+- [Mastering Markdown](https://guides.github.com/features/mastering-markdown/) - A different Quick reference sheet similar to above
+- [MediaWiki internal link formatting](https://www.mediawiki.org/wiki/Help:Links) - How to format links to other wiki pages within a single wiki
+- [Markdown Anchors](https://gist.github.com/asabaylus/3071099) - How to format links to Markdown headers within a single wiki page
+- [Markdown Table Generator](https://www.tablesgenerator.com/markdown_tables#) - Generator for Markdown tables
