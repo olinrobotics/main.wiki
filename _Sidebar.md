@@ -4,6 +4,7 @@
 - [Asana]() - Task Management Software
 - [Documentation](https://github.com/olinrobotics/main/wiki/Documentation-Tutorial) - Github Wiki Use
 - [GitHub](https://github.com/olinrobotics/olinrobotics.github.io/wiki/Tutorial:-Basics-of-Github) - Version Control Software
+- [[Electrical Schematics]] - Software for Designing PCBs & Drawing Circuit Diagrams
 - [Raspberry Pi]() - Single-Board Computer Platform
 - [ROS]() - Robot Operating System
 - [Slack](https://olinrobo.slack.com/) - Communication Platform
