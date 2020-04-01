@@ -62,4 +62,5 @@ You're almost done! The last step is to make sure future research students can f
 - [Mastering Markdown](https://guides.github.com/features/mastering-markdown/) - A different Quick reference sheet similar to above
 - [MediaWiki internal link formatting](https://www.mediawiki.org/wiki/Help:Links) - How to format links to other wiki pages within a single wiki
 - [Markdown Anchors](https://gist.github.com/asabaylus/3071099) - How to format links to Markdown headers within a single wiki page
-- [Markdown Table Generator](https://www.tablesgenerator.com/markdown_tables#) - Generator for Markdown tables
+- [Markdown Table Generator](https://www.tablesgenerator.com/markdown_tables#)
+- [Markdown Table of Contents Generator](https://ecotrust-canada.github.io/markdown-toc/)
